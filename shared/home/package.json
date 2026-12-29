@@ -26,13 +26,13 @@
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.1.0",
-    "jsdom": "^30.1.3",
-    "vite": "^8.3.5",
-    "vitest": "^5.1.0",
-    "wrangler": "^4.157.0"
+    "@vitest/coverage-v8": "^5.1.2",
+    "jsdom": "^31.3.0",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
   }
 }
